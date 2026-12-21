@@ -6,8 +6,8 @@ Campus lost & found with **fuzzy matching** between lost and found reports,
 plus a **claim-verification** flow so an item is only handed over to someone
 who knows a hidden detail about it.
 
-> Status: built and tested locally. **Not on GitHub yet** — this folder is
-> ready to become its own repository (suggested name: `KhojLostFound`).
+> Built by Devojeet Dey (3rd-year B.Tech CSE, AI/ML), with unit tests
+> and a live browser demo (link above).
 
 ## Problem
 
